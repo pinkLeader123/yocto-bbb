@@ -1,0 +1,11 @@
+temp/
+sstate-cache/
+downloads/
+cache/
+*.wic
+*.jffs2
+*.tar.bz2
+*.manifest
+*.testdata.json
+*.log
+*.lock
